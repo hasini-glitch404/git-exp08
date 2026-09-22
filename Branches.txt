@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>University Branches</title>
+</head>
+<body>
+
+    <h1>University Departments and Branches</h1>
+
+    <h2>Faculty of Engineering and Technology</h2>
+
+    <h3>Computer Science and Engineering</h3>
+    <p>Department Code: CSE</p>
+    <p>Head of Department: Dr. Robert Miller</p>
+    <p>Programs Offered: B.Tech, M.Tech, Ph.D.</p>
+    <p>Contact Email: cse@university.edu</p>
+
+    <h3>Information Technology</h3>
+    <p>Department Code: IT</p>
+    <p>Head of Department: Dr. Karen Wilson</p>
+    <p>Programs Offered: B.Tech, M.Tech</p>
+    <p>Contact Email: it@university.edu</p>
+
+    <h3>Electronics and Communication Engineering</h3>
+    <p>Department Code: ECE</p>
+    <p>Head of Department: Dr. David Anderson</p>
+    <p>Programs Offered: B.Tech, M.Tech, Ph.D.</p>
+    <p>Contact Email: ece@university.edu</p>
+
+    <h3>Mechanical Engineering</h3>
+    <p>Department Code: ME</p>
+    <p>Head of Department: Dr. Thomas Clark</p>
+    <p>Programs Offered: B.Tech, M.Tech, Ph.D.</p>
+    <p>Contact Email: me@university.edu</p>
+
+    <h3>Civil Engineering</h3>
+    <p>Department Code: CE</p>
+    <p>Head of Department: Dr. Laura White</p>
+    <p>Programs Offered: B.Tech, M.Tech</p>
+    <p>Contact Email: ce@university.edu</p>
+
+
+    <h2>Faculty of Science</h2>
+
+    <h3>Data Science and Artificial Intelligence</h3>
+    <p>Department Code: DSAI</p>
+    <p>Head of Department: Dr. James Taylor</p>
+    <p>Programs Offered: B.Sc, M.Sc, Ph.D.</p>
+    <p>Contact Email: dsai@university.edu</p>
+
+    <h3>Physics</h3>
+    <p>Department Code: PHY</p>
+    <p>Head of Department: Dr. Susan Martinez</p>
+    <p>Programs Offered: B.Sc, M.Sc, Ph.D.</p>
+    <p>Contact Email: physics@university.edu</p>
+
+    <h3>Mathematics and Statistics</h3>
+    <p>Department Code: MATH</p>
+    <p>Head of Department: Dr. Richard Lee</p>
+    <p>Programs Offered: B.Sc, M.Sc, Ph.D.</p>
+    <p>Contact Email: math@university.edu</p>
+
+
+    <h2>Faculty of Business and Management</h2>
+
+    <h3>Business Administration</h3>
+    <p>Department Code: BBA</p>
+    <p>Head of Department: Dr. Patricia Harris</p>
+    <p>Programs Offered: BBA, MBA, Ph.D.</p>
+    <p>Contact Email: bba@university.edu</p>
+
+    <h3>Finance and Accounting</h3>
+    <p>Department Code: FIN</p>
+    <p>Head of Department: Dr. Charles King</p>
+    <p>Programs Offered: B.Com, M.Com, MBA</p>
+    <p>Contact Email: finance@university.edu</p>
+
+</body>
+</html>
