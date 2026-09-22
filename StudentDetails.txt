@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details</title>
+</head>
+<body>
+
+    <h1>Student Information Record</h1>
+
+    <h2>Student 1</h2>
+    <p>Roll No: 101</p>
+    <p>Name: Alex Johnson</p>
+    <p>Course: Computer Science</p>
+    <p>Year: 2nd Year</p>
+    <p>Email: alex.j@example.com</p>
+
+    <h2>Student 2</h2>
+    <p>Roll No: 102</p>
+    <p>Name: Sarah Smith</p>
+    <p>Course: Information Technology</p>
+    <p>Year: 3rd Year</p>
+    <p>Email: sarah.s@example.com</p>
+
+    <h2>Student 3</h2>
+    <p>Roll No: 103</p>
+    <p>Name: Michael Brown</p>
+    <p>Course: Electronics Engineering</p>
+    <p>Year: 1st Year</p>
+    <p>Email: m.brown@example.com</p>
+
+    <h2>Student 4</h2>
+    <p>Roll No: 104</p>
+    <p>Name: Emily Davis</p>
+    <p>Course: Data Science</p>
+    <p>Year: 4th Year</p>
+    <p>Email: emily.d@example.com</p>
+
+</body>
+</html>
